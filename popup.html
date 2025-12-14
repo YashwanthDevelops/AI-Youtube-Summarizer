@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Summarizer Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <h1>YouTube Summarizer</h1>
+      <p class="subtitle">AI-Powered Video Summaries</p>
+    </header>
+
+    <main class="popup-content">
+      <section class="settings-section">
+        <h2>API Configuration</h2>
+        
+        <div class="form-group">
+          <label for="apiKeyInput">Gemini 2.5 Pro API Key</label>
+          <input 
+            type="password" 
+            id="apiKeyInput" 
+            class="api-key-input" 
+            placeholder="Enter your API key here"
+          >
+          <button id="toggleApiKeyBtn" class="toggle-btn" title="Toggle visibility">👁️</button>
+        </div>
+
+        <div class="form-actions">
+          <button id="saveBtn" class="btn btn-primary">Save API Key</button>
+          <button id="clearBtn" class="btn btn-secondary">Clear</button>
+        </div>
+
+        <div id="statusMessage" class="status-message"></div>
+      </section>
+
+      <section class="help-section">
+        <h3>How to Get Your API Key</h3>
+        <ol class="help-list">
+          <li>Visit <a href="https://makersuite.google.com/app/apikey" target="_blank">Google AI Studio</a></li>
+          <li>Click "Create API Key"</li>
+          <li>Copy the key and paste it above</li>
+          <li>Click "Save API Key"</li>
+        </ol>
+      </section>
+
+      <section class="usage-section">
+        <h3>How to Use</h3>
+        <ul class="usage-list">
+          <li>Visit any YouTube video</li>
+          <li>Look for the 📝 button on video thumbnails</li>
+          <li>Click the button to generate a summary</li>
+          <li>Summaries are automatically cached for 7 days</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="popup-footer">
+      <p>Version 1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
